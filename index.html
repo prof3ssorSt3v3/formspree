@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormSpree</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>FormSpree Demo</h1>
+      </div>
+    </header>
+    <main class="container">
+      <form action="https://formspree.io/f/xdezkgor" method="post">
+        <label for="fullname" class="formbox">
+          Full Name:
+          <input type="text" name="fullname" id="fullname" required />
+        </label>
+        <label for="email" class="formbox">
+          E-mail:
+          <input type="email" name="email" id="email" required />
+        </label>
+        <label for="cheese" class="formbox">
+          Favourite Cheese:
+          <input type="text" name="cheese" id="cheese" required />
+        </label>
+        <label for="account" class="formbox">
+          Account Type:
+          <select id="account" name="account">
+            <option value="--">--Please choose an account type--</option>
+            <option value="student">Student</option>
+            <option value="faculty">Teacher</option>
+            <option value="admin">Administrative</option>
+          </select>
+        </label>
+        <p class="formbox">
+          <button id="btnRegister" type="submit">Register</button>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>
